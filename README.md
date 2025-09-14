@@ -79,11 +79,8 @@ You can provide your Google OAuth2 credentials Using Environment Variables:
 - Ensure your Google Cloud project has OAuth consent screen configured and is in testing or production mode.
 - Make sure the redirect URIs match exactly.
 - If you change ports, update the redirect URIs in Google Cloud and the `application.properties` files.
-- If using a `.env` file, ensure it is in the correct directory and named exactly `.env`.
-
 ---
 
 ## References
 - [Spring Security OAuth2 Client Docs](https://docs.spring.io/spring-security/reference/servlet/oauth2/login/index.html)
 - [Google Identity Platform Docs](https://developers.google.com/identity/protocols/oauth2)
-- [dotenv-java](https://github.com/cdimascio/dotenv-java)

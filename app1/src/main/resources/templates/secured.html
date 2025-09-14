@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>App1 Secured</title>
+</head>
+<body>
+<h1>Secured Page (App1)</h1>
+<p th:text="'Hello, ' + ${user.fullName} + '!'">Hello, User!</p>
+<p>Email: <span th:text="${user.email}"></span></p>
+<p><a href="/logout">Logout</a></p>
+</body>
+</html>
+
